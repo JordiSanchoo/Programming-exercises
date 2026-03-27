@@ -1,0 +1,17 @@
+struct node {
+	char _c;		// caracter
+	node *_esq;		// fill esquerre
+	node *_cent;		// Utilizamos estructura de TST por eficiencia
+	node *_dret;		// fill dret
+};
+node* copia_dicc(node *p);
+void elimina_nodes(node *p);
+node* rinsereix(node *p, const string& s, nat i);
+void prefixaux(node *ptr, nat i, const string &p, string &prefijo, string &prefijoValido) const;
+void satisfa(node *p, nat i, const vector<string>& q, list<string>& L, string palabra) const;
+bool conte(const string &s, char c) const;
+void llista_paraules_aux(node *p, nat k, list<string>& L, string palabra) const;
+
+node *_arrel;
+nat _quants;
+

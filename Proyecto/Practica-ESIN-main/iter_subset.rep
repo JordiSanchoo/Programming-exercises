@@ -1,0 +1,4 @@
+    nat _n;             // Dimensions de l'espai {1,...,n} i mida dels subconjunts k.
+    nat _k;
+    subset _subcj_act; 	// Subconjunt actual.
+    bool _last;      	// Indica si és l'ultim subconjunt del conjunt de subconjunts.

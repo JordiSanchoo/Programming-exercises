@@ -1,0 +1,8 @@
+struct Node{
+	int value;
+	Node* seg;
+};
+
+Node* _first;
+Node* _last;
+int _total;

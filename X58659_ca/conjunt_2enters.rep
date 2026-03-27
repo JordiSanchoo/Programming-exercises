@@ -1,0 +1,8 @@
+static const unsigned int MAX = 1000;
+    struct node {
+      pair<int, int> info;  // Informació del node
+      node *seg; 			// Punter al següent element
+    };
+    node *_first;	// Punter al primer element
+    node *_last;  	// Punter a l'ultim element
+    int _size;		// Mida de la llista

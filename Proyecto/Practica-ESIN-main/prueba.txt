@@ -1,0 +1,5 @@
+init a anagrames
+a_ins ALHO
+a_ins HOLA
+mac AHLO
+

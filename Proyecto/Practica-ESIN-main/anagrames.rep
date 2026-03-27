@@ -1,0 +1,17 @@
+struct node_hash {
+	string _p;
+	node_hash* _seg;
+};
+	node_hash** _taula;
+	nat _M; 	// Mida de la paraula
+	nat _quants; //Nº d’elements guardats al diccionari
+	nat _files_ocupades;
+	
+	
+	nat hash(const string& palabra) const;
+	void copia_nodes(const anagrames& A);
+	void esborra_nodes();
+	void inserta_a_llista(node_hash* p, const string& paraula, nat i);
+	void redispersio();
+	
+	
